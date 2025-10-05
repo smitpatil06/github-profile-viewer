@@ -1,0 +1,7 @@
+/* app/globals.css */
+
+/* This replaces the old "@tailwind base;" */
+@import "tailwindcss/preflight";
+
+/* This now includes both components and utilities, replacing the other two lines */
+@import "tailwindcss/utilities";
